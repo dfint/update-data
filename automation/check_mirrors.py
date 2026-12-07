@@ -49,6 +49,14 @@ async def get_dict_manifest(
     return response.json()
 
 
+async def get_dict_manifest_v4(
+    client: httpx.AsyncClient, mirror: str
+) -> list[dict[str, Any]]:
+    response = await client.get(mirror + "/update-data/metadata/dict_v4.json")
+    response.raise_for_status()
+    return response.json()
+
+
 async def probe_url(client: httpx.AsyncClient, url: str) -> None:
     response = await client.get(url)
     response.raise_for_status()
@@ -63,11 +71,13 @@ async def check_mirror(mirror: str) -> None:
         async with asyncio.TaskGroup() as tg:
             hook_task = tg.create_task(get_hook_manifest(client, mirror))
             dict_task = tg.create_task(get_dict_manifest(client, mirror))
+            dict_v4_task = tg.create_task(get_dict_manifest_v4(client, mirror))
 
     print("Done.")
 
     hook_data = hook_task.result()
     dict_data = dict_task.result()
+    dict_v4_data = dict_v4_task.result()
 
     print("Checking URLs...")
     semaphore = asyncio.Semaphore(20)
@@ -105,6 +115,13 @@ async def check_mirror(mirror: str) -> None:
                         wrapper(probe_url(client, mirror + item["encoding"]))
                     ),
                 ]
+            )
+
+        for item in dict_v4_data:
+            tasks.extend(
+                asyncio.create_task(wrapper(probe_url(client, mirror + item[key])))
+                for key in ("csv", "objects_csv", "lua_csv", "text_set_csv", "font", "encoding")
+                if key in item
             )
 
         for task in tqdm.as_completed(tasks):

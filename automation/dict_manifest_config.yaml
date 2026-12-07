@@ -2,6 +2,18 @@ file_locations:
   csv:
     repo: autobuild
     path: translation_build/csv_with_objects/
+  csv_hardcoded:
+    repo: autobuild
+    path: translation_build/csv/
+  objects_csv:
+    repo: autobuild
+    path: translation_build/csv_objects/
+  lua_csv:
+    repo: autobuild
+    path: translation_build/csv_lua/
+  text_set_csv:
+    repo: autobuild
+    path: translation_build/csv_text_set/
   font:
     repo: update-data
     path: store/fonts/
