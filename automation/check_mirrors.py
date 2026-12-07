@@ -121,7 +121,7 @@ async def check_mirror(mirror: str) -> None:
             tasks.extend(
                 asyncio.create_task(wrapper(probe_url(client, mirror + item[key])))
                 for key in ("hardcoded_csv", "objects_csv", "lua_csv", "text_set_csv", "font", "encoding")
-                if key in item
+                if item.get(key)
             )
 
         for task in tqdm.as_completed(tasks):
