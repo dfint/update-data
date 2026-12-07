@@ -84,6 +84,10 @@ def get_v4_files(
     csv_file = next(file for file in entry.files if file.name == "csv")
     if csv_file.path is None:
         csv_files = [csv_file.model_copy(update={"name": "hardcoded_csv"})]
+        csv_files.extend(
+            FileInfo(name=name)
+            for name in ("objects_csv", "lua_csv", "text_set_csv")
+        )
     else:
         csv_files = []
         for name, location_name in V4_CSV_FILE_LOCATIONS.items():
@@ -114,6 +118,10 @@ def calculate_checksums(config: Config) -> None:
         files_v4 = []
         checksum_data = b""
         for file in get_v4_files(entry, config.file_locations):
+            if file.repo is None or file.full_path is None:
+                files_v4.append(file)
+                continue
+
             try:
                 file_data = get_file_data(file)
             except requests.HTTPError as ex:
@@ -122,9 +130,11 @@ def calculate_checksums(config: Config) -> None:
                     and ex.response is not None
                     and ex.response.status_code == 404
                 ):
-                    print(f"Skipping missing {file.name} for {entry.language}")
+                    print(f"Setting missing {file.name} to null for {entry.language}")
+                    files_v4.append(FileInfo(name=file.name))
                     continue
-                raise
+                else:
+                    raise
 
             files_v4.append(file)
             checksum_data += file_data
@@ -188,7 +198,9 @@ def write_dict_manifest_v4(config: Config) -> None:
             language_info["code"] = entry.code
 
         for file in entry.files_v4:
-            language_info[file.name] = f"/{file.repo}/{file.full_path}"
+            language_info[file.name] = (
+                f"/{file.repo}/{file.full_path}" if file.repo is not None and file.full_path is not None else None
+            )
 
         language_info["checksum"] = entry.checksum_v4
         manifest_data.append(language_info)
