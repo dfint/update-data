@@ -44,7 +44,7 @@ class Config(BaseModel):
 
 
 V4_CSV_FILE_LOCATIONS = {
-    "csv": "csv_hardcoded",
+    "hardcoded_csv": "csv_hardcoded",
     "objects_csv": "objects_csv",
     "lua_csv": "lua_csv",
     "text_set_csv": "text_set_csv",
@@ -83,7 +83,7 @@ def get_v4_files(
 ) -> list[FileInfo]:
     csv_file = next(file for file in entry.files if file.name == "csv")
     if csv_file.path is None:
-        csv_files = [csv_file]
+        csv_files = [csv_file.model_copy(update={"name": "hardcoded_csv"})]
     else:
         csv_files = []
         for name, location_name in V4_CSV_FILE_LOCATIONS.items():

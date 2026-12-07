@@ -120,7 +120,7 @@ async def check_mirror(mirror: str) -> None:
         for item in dict_v4_data:
             tasks.extend(
                 asyncio.create_task(wrapper(probe_url(client, mirror + item[key])))
-                for key in ("csv", "objects_csv", "lua_csv", "text_set_csv", "font", "encoding")
+                for key in ("hardcoded_csv", "objects_csv", "lua_csv", "text_set_csv", "font", "encoding")
                 if key in item
             )
 
