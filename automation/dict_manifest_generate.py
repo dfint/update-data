@@ -27,6 +27,7 @@ class FileInfo(BaseModel):
     branch: str = "main"
     path: str | None = None
     full_path: str | None = None
+    repo_is_explicit: bool = False
 
 
 class DictManifestConfigEntry(BaseModel):
@@ -68,6 +69,7 @@ def fill_file_locations(config: Config) -> None:
     for entry in config.languages:
         for file in entry.files:
             if file.repo:
+                file.repo_is_explicit = True
                 file.full_path = file.full_path or file.path
                 continue
 
@@ -82,7 +84,7 @@ def get_v4_files(
     file_locations: dict[str, FileLocationInfo],
 ) -> list[FileInfo]:
     csv_file = next(file for file in entry.files if file.name == "csv")
-    if csv_file.path is None:
+    if csv_file.repo_is_explicit or csv_file.path is None:
         csv_files = [csv_file.model_copy(update={"name": "hardcoded_csv"})]
         csv_files.extend(
             FileInfo(name=name)
@@ -126,15 +128,14 @@ def calculate_checksums(config: Config) -> None:
                 file_data = get_file_data(file)
             except requests.HTTPError as ex:
                 if (
-                    file.name in {"objects_csv", "lua_csv", "text_set_csv"}
+                    file.name in V4_CSV_FILE_LOCATIONS
                     and ex.response is not None
                     and ex.response.status_code == 404
                 ):
                     print(f"Setting missing {file.name} to null for {entry.language}")
                     files_v4.append(FileInfo(name=file.name))
                     continue
-                else:
-                    raise
+                raise
 
             files_v4.append(file)
             checksum_data += file_data
