@@ -1,7 +1,8 @@
 import binascii
 import json
 from pathlib import Path
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
+import requests
 import strictyaml
 
 from utils import get_from_url
@@ -33,11 +34,21 @@ class DictManifestConfigEntry(BaseModel):
     code: str | None = None
     files: list[FileInfo]
     checksum: int | None = None
+    checksum_v4: int | None = None
+    files_v4: list[FileInfo] = Field(default_factory=list)
 
 
 class Config(BaseModel):
     file_locations: dict[str, FileLocationInfo]
     languages: list[DictManifestConfigEntry]
+
+
+V4_CSV_FILE_LOCATIONS = {
+    "csv": "csv_hardcoded",
+    "objects_csv": "objects_csv",
+    "lua_csv": "lua_csv",
+    "text_set_csv": "text_set_csv",
+}
 
 
 def load_config() -> Config:
@@ -66,14 +77,60 @@ def fill_file_locations(config: Config) -> None:
             file.full_path = default_location.path + file.path
 
 
+def get_v4_files(
+    entry: DictManifestConfigEntry,
+    file_locations: dict[str, FileLocationInfo],
+) -> list[FileInfo]:
+    csv_file = next(file for file in entry.files if file.name == "csv")
+    if csv_file.path is None:
+        csv_files = [csv_file]
+    else:
+        csv_files = []
+        for name, location_name in V4_CSV_FILE_LOCATIONS.items():
+            location = file_locations[location_name]
+            csv_files.append(
+                FileInfo(
+                    name=name,
+                    repo=location.repo,
+                    branch=location.branch,
+                    full_path=location.path + csv_file.path,
+                )
+            )
+
+    other_files = [file for file in entry.files if file.name in {"font", "encoding"}]
+    return [*csv_files, *other_files]
+
+
+def calculate_checksum(files: list[FileInfo]) -> int:
+    data = b""
+    for file in files:
+        data += get_file_data(file)
+    return binascii.crc32(data)
+
+
 def calculate_checksums(config: Config) -> None:
     for entry in config.languages:
-        data = b""
-        for file in entry.files:
-            file_data = get_file_data(file)
-            data += file_data
+        entry.checksum = calculate_checksum(entry.files)
+        files_v4 = []
+        checksum_data = b""
+        for file in get_v4_files(entry, config.file_locations):
+            try:
+                file_data = get_file_data(file)
+            except requests.HTTPError as ex:
+                if (
+                    file.name in {"objects_csv", "lua_csv", "text_set_csv"}
+                    and ex.response is not None
+                    and ex.response.status_code == 404
+                ):
+                    print(f"Skipping missing {file.name} for {entry.language}")
+                    continue
+                raise
 
-        entry.checksum = binascii.crc32(data)
+            files_v4.append(file)
+            checksum_data += file_data
+
+        entry.files_v4 = files_v4
+        entry.checksum_v4 = binascii.crc32(checksum_data)
 
 
 def write_dict_manifest_v1(config: Config) -> None:
@@ -120,6 +177,28 @@ def write_dict_manifest_v3(config: Config) -> None:
     )
 
 
+def write_dict_manifest_v4(config: Config) -> None:
+    manifest_data = []
+    for entry in config.languages:
+        language_info = {
+            "language": entry.language,
+        }
+
+        if entry.code:
+            language_info["code"] = entry.code
+
+        for file in entry.files_v4:
+            language_info[file.name] = f"/{file.repo}/{file.full_path}"
+
+        language_info["checksum"] = entry.checksum_v4
+        manifest_data.append(language_info)
+
+    dict_json_path = REPO_ROOT / "metadata/dict_v4.json"
+    dict_json_path.write_text(
+        json.dumps(manifest_data, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
+
+
 def main() -> None:
     print("Loading config...")
     config = load_config()
@@ -130,6 +209,8 @@ def main() -> None:
     write_dict_manifest_v1(config)
     print("Writing dict manifest v3...")
     write_dict_manifest_v3(config)
+    print("Writing dict manifest v4...")
+    write_dict_manifest_v4(config)
     print("Done.")
 
 

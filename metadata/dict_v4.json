@@ -1,0 +1,191 @@
+[
+  {
+    "language": "Беларуская",
+    "code": "be",
+    "csv": "/autobuild/translation_build/csv/Belarusian/dfint_dictionary.csv",
+    "objects_csv": "/autobuild/translation_build/csv_objects/Belarusian/dfint_dictionary.csv",
+    "font": "/update-data/store/fonts/cp866.png",
+    "encoding": "/update-data/store/encodings/cp866.toml",
+    "checksum": 1839231020
+  },
+  {
+    "language": "Čeština",
+    "code": "cs",
+    "csv": "/autobuild/translation_build/csv/Czech/dfint_dictionary.csv",
+    "objects_csv": "/autobuild/translation_build/csv_objects/Czech/dfint_dictionary.csv",
+    "lua_csv": "/autobuild/translation_build/csv_lua/Czech/dfint_dictionary.csv",
+    "text_set_csv": "/autobuild/translation_build/csv_text_set/Czech/dfint_dictionary.csv",
+    "font": "/update-data/store/fonts/cp852.png",
+    "encoding": "/update-data/store/encodings/cp852.toml",
+    "checksum": 1031580636
+  },
+  {
+    "language": "Deutsch",
+    "code": "de",
+    "csv": "/autobuild/translation_build/csv/German/dfint_dictionary.csv",
+    "objects_csv": "/autobuild/translation_build/csv_objects/German/dfint_dictionary.csv",
+    "lua_csv": "/autobuild/translation_build/csv_lua/German/dfint_dictionary.csv",
+    "text_set_csv": "/autobuild/translation_build/csv_text_set/German/dfint_dictionary.csv",
+    "font": "/update-data/store/fonts/cp437.png",
+    "encoding": "/update-data/store/encodings/cp437.toml",
+    "checksum": 1736105206
+  },
+  {
+    "language": "Español",
+    "code": "es",
+    "csv": "/autobuild/translation_build/csv/Spanish/dfint_dictionary.csv",
+    "objects_csv": "/autobuild/translation_build/csv_objects/Spanish/dfint_dictionary.csv",
+    "lua_csv": "/autobuild/translation_build/csv_lua/Spanish/dfint_dictionary.csv",
+    "text_set_csv": "/autobuild/translation_build/csv_text_set/Spanish/dfint_dictionary.csv",
+    "font": "/update-data/store/fonts/cp850.png",
+    "encoding": "/update-data/store/encodings/cp850.toml",
+    "checksum": 2395871298
+  },
+  {
+    "language": "Esperanto",
+    "code": "eo",
+    "csv": "/autobuild/translation_build/csv/Esperanto/dfint_dictionary.csv",
+    "objects_csv": "/autobuild/translation_build/csv_objects/Esperanto/dfint_dictionary.csv",
+    "text_set_csv": "/autobuild/translation_build/csv_text_set/Esperanto/dfint_dictionary.csv",
+    "font": "/update-data/store/fonts/latin3.png",
+    "encoding": "/update-data/store/encodings/cp437.toml",
+    "checksum": 3108927504
+  },
+  {
+    "language": "Français",
+    "code": "fr",
+    "csv": "/autobuild/translation_build/csv/French/dfint_dictionary.csv",
+    "objects_csv": "/autobuild/translation_build/csv_objects/French/dfint_dictionary.csv",
+    "lua_csv": "/autobuild/translation_build/csv_lua/French/dfint_dictionary.csv",
+    "text_set_csv": "/autobuild/translation_build/csv_text_set/French/dfint_dictionary.csv",
+    "font": "/update-data/store/fonts/cp859.png",
+    "encoding": "/update-data/store/encodings/cp859.toml",
+    "checksum": 1819533492
+  },
+  {
+    "language": "Italiano",
+    "code": "it",
+    "csv": "/autobuild/translation_build/csv/Italian/dfint_dictionary.csv",
+    "objects_csv": "/autobuild/translation_build/csv_objects/Italian/dfint_dictionary.csv",
+    "lua_csv": "/autobuild/translation_build/csv_lua/Italian/dfint_dictionary.csv",
+    "text_set_csv": "/autobuild/translation_build/csv_text_set/Italian/dfint_dictionary.csv",
+    "font": "/update-data/store/fonts/cp850.png",
+    "encoding": "/update-data/store/encodings/cp850.toml",
+    "checksum": 2511952350
+  },
+  {
+    "language": "Magyar",
+    "code": "hu",
+    "csv": "/autobuild/translation_build/csv/Hungarian/dfint_dictionary.csv",
+    "objects_csv": "/autobuild/translation_build/csv_objects/Hungarian/dfint_dictionary.csv",
+    "lua_csv": "/autobuild/translation_build/csv_lua/Hungarian/dfint_dictionary.csv",
+    "text_set_csv": "/autobuild/translation_build/csv_text_set/Hungarian/dfint_dictionary.csv",
+    "font": "/update-data/store/fonts/cp852.png",
+    "encoding": "/update-data/store/encodings/cp852.toml",
+    "checksum": 3477698938
+  },
+  {
+    "language": "Nederlands",
+    "code": "nl",
+    "csv": "/autobuild/translation_build/csv/Dutch/dfint_dictionary.csv",
+    "objects_csv": "/autobuild/translation_build/csv_objects/Dutch/dfint_dictionary.csv",
+    "text_set_csv": "/autobuild/translation_build/csv_text_set/Dutch/dfint_dictionary.csv",
+    "font": "/update-data/store/fonts/cp437.png",
+    "encoding": "/update-data/store/encodings/cp437.toml",
+    "checksum": 4028892110
+  },
+  {
+    "language": "Polski",
+    "code": "pl",
+    "csv": "/autobuild/translation_build/csv/Polish/dfint_dictionary.csv",
+    "objects_csv": "/autobuild/translation_build/csv_objects/Polish/dfint_dictionary.csv",
+    "lua_csv": "/autobuild/translation_build/csv_lua/Polish/dfint_dictionary.csv",
+    "text_set_csv": "/autobuild/translation_build/csv_text_set/Polish/dfint_dictionary.csv",
+    "font": "/update-data/store/fonts/cp852.png",
+    "encoding": "/update-data/store/encodings/cp852.toml",
+    "checksum": 3989510200
+  },
+  {
+    "language": "Português (Brasil)",
+    "code": "pt-BR",
+    "csv": "/autobuild/translation_build/csv/Portuguese%20(Brazil)/dfint_dictionary.csv",
+    "objects_csv": "/autobuild/translation_build/csv_objects/Portuguese%20(Brazil)/dfint_dictionary.csv",
+    "lua_csv": "/autobuild/translation_build/csv_lua/Portuguese%20(Brazil)/dfint_dictionary.csv",
+    "text_set_csv": "/autobuild/translation_build/csv_text_set/Portuguese%20(Brazil)/dfint_dictionary.csv",
+    "font": "/update-data/store/fonts/cp850.png",
+    "encoding": "/update-data/store/encodings/cp850.toml",
+    "checksum": 1236818150
+  },
+  {
+    "language": "Русский",
+    "code": "ru",
+    "csv": "/autobuild/translation_build/csv/Russian/dfint_dictionary.csv",
+    "objects_csv": "/autobuild/translation_build/csv_objects/Russian/dfint_dictionary.csv",
+    "lua_csv": "/autobuild/translation_build/csv_lua/Russian/dfint_dictionary.csv",
+    "text_set_csv": "/autobuild/translation_build/csv_text_set/Russian/dfint_dictionary.csv",
+    "font": "/update-data/store/fonts/cp866r.png",
+    "encoding": "/update-data/store/encodings/cp866.toml",
+    "checksum": 2606925928
+  },
+  {
+    "language": "Русский (cp1251)",
+    "csv": "/autobuild/translation_build/csv/Russian%20(cp1251)/dfint_dictionary.csv",
+    "objects_csv": "/autobuild/translation_build/csv_objects/Russian%20(cp1251)/dfint_dictionary.csv",
+    "lua_csv": "/autobuild/translation_build/csv_lua/Russian%20(cp1251)/dfint_dictionary.csv",
+    "text_set_csv": "/autobuild/translation_build/csv_text_set/Russian%20(cp1251)/dfint_dictionary.csv",
+    "font": "/update-data/store/fonts/cp1251.png",
+    "encoding": "/update-data/store/encodings/cp1251.toml",
+    "checksum": 4011944438
+  },
+  {
+    "language": "Türkçe",
+    "code": "tr",
+    "csv": "/autobuild/translation_build/csv/Turkish/dfint_dictionary.csv",
+    "objects_csv": "/autobuild/translation_build/csv_objects/Turkish/dfint_dictionary.csv",
+    "lua_csv": "/autobuild/translation_build/csv_lua/Turkish/dfint_dictionary.csv",
+    "text_set_csv": "/autobuild/translation_build/csv_text_set/Turkish/dfint_dictionary.csv",
+    "font": "/update-data/store/fonts/cp857.png",
+    "encoding": "/update-data/store/encodings/cp857.toml",
+    "checksum": 775152347
+  },
+  {
+    "language": "Українська",
+    "code": "uk",
+    "csv": "/autobuild/translation_build/csv/Ukrainian/dfint_dictionary.csv",
+    "objects_csv": "/autobuild/translation_build/csv_objects/Ukrainian/dfint_dictionary.csv",
+    "lua_csv": "/autobuild/translation_build/csv_lua/Ukrainian/dfint_dictionary.csv",
+    "text_set_csv": "/autobuild/translation_build/csv_text_set/Ukrainian/dfint_dictionary.csv",
+    "font": "/update-data/store/fonts/cp866u.png",
+    "encoding": "/update-data/store/encodings/cp866u.toml",
+    "checksum": 4071897994
+  },
+  {
+    "language": "Vietnamese",
+    "code": "vi",
+    "csv": "/autobuild/translation_build/csv/Vietnamese/dfint_dictionary.csv",
+    "objects_csv": "/autobuild/translation_build/csv_objects/Vietnamese/dfint_dictionary.csv",
+    "lua_csv": "/autobuild/translation_build/csv_lua/Vietnamese/dfint_dictionary.csv",
+    "text_set_csv": "/autobuild/translation_build/csv_text_set/Vietnamese/dfint_dictionary.csv",
+    "font": "/update-data/store/fonts/viscii.png",
+    "encoding": "/update-data/store/encodings/viscii.toml",
+    "checksum": 2164677047
+  },
+  {
+    "language": "Japanese (Romaji)",
+    "code": "ja",
+    "csv": "/autobuild/translation_build/csv/Japanese%20(Romaji)/dfint_dictionary.csv",
+    "objects_csv": "/autobuild/translation_build/csv_objects/Japanese%20(Romaji)/dfint_dictionary.csv",
+    "text_set_csv": "/autobuild/translation_build/csv_text_set/Japanese%20(Romaji)/dfint_dictionary.csv",
+    "font": "/update-data/store/fonts/cp437.png",
+    "encoding": "/update-data/store/encodings/cp437.toml",
+    "checksum": 4092067814
+  },
+  {
+    "language": "English",
+    "code": "en",
+    "csv": "/update-data/store/csv/en.csv",
+    "font": "/update-data/store/fonts/cp437.png",
+    "encoding": "/update-data/store/encodings/cp437.toml",
+    "checksum": 2004676737
+  }
+]
