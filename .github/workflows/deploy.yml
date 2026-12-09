@@ -14,6 +14,7 @@ on:
     workflows: 
       - "Update dictionary manifest"
       - "Update hook manifest"
+      - "Update patcher manifest"
     branches: [main]
     types: 
       - completed
@@ -23,6 +24,7 @@ permissions:
 
 jobs:
   prepare:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.name != 'Update patcher manifest' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v7
