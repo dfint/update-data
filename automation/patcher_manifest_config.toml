@@ -2,22 +2,22 @@
 platform = "linux"
 type = "library"
 df_checksum = "default"
-url = "https://github.com/dfint/df-translation-library/releases/download/0.2.0/libdf_translation_library.so"
+url = "https://github.com/dfint/df-translation-library/releases/download/0.2.1/libdf_translation_library.so"
 
 [[assets]]
 platform = "linux"
 type = "cli"
 df_checksum = "default"
-url = "https://github.com/dfint/df-translation-library/releases/download/0.2.0/df_translation_cli"
+url = "https://github.com/dfint/df-translation-library/releases/download/0.2.1/df_translation_cli"
 
 [[assets]]
 platform = "windows"
 type = "library"
 df_checksum = "default"
-url = "https://github.com/dfint/df-translation-library/releases/download/0.2.0/df_translation_library.dll"
+url = "https://github.com/dfint/df-translation-library/releases/download/0.2.1/df_translation_library.dll"
 
 [[assets]]
 platform = "windows"
 type = "cli"
 df_checksum = "default"
-url = "https://github.com/dfint/df-translation-library/releases/download/0.2.0/df_translation_cli.exe"
+url = "https://github.com/dfint/df-translation-library/releases/download/0.2.1/df_translation_cli.exe"
