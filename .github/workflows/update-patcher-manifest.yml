@@ -1,0 +1,51 @@
+name: Update patcher manifest
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'automation/patcher_manifest_*.py'
+      - 'automation/patcher_manifest_config.toml'
+      - 'metadata/patcher.json'
+      - 'store/patcher/**'
+      - '.github/workflows/update-patcher-manifest.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'automation/patcher_manifest_*.py'
+      - 'automation/patcher_manifest_config.toml'
+      - 'metadata/patcher.json'
+      - 'store/patcher/**'
+      - '.github/workflows/update-patcher-manifest.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: update-patcher-manifest-${{ github.ref }}
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Update patcher manifest
+        run: python automation/patcher_manifest_update.py
+
+      - name: Commit manifest and assets
+        if: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
+        uses: EndBug/add-and-commit@v11.1.1
+        with:
+          add: '["metadata/patcher.json", "store/patcher"]'
+          author_name: github-actions[bot]
+          author_email: 41898282+github-actions[bot]@users.noreply.github.com
+          message: "Update patcher manifest"
