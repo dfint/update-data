@@ -4,27 +4,27 @@
     "type": "library",
     "df_checksum": null,
     "file_checksum": 3588336925,
-    "url": "/update-data/store/patcher/03034b42d6d5b816/libdf_translation_library.so"
+    "url": "/update-data/store/patcher/0.2.4_c077aad5/libdf_translation_library.so"
   },
   {
     "platform": "linux",
     "type": "cli",
     "df_checksum": null,
     "file_checksum": 1736471753,
-    "url": "/update-data/store/patcher/3d97ffaa1a25a833/df_translation_cli"
+    "url": "/update-data/store/patcher/0.2.4_c077aad5/df_translation_cli"
   },
   {
     "platform": "windows",
     "type": "library",
     "df_checksum": null,
     "file_checksum": 3309504778,
-    "url": "/update-data/store/patcher/bfbe507357cb0114/df_translation_library.dll"
+    "url": "/update-data/store/patcher/0.2.4_c077aad5/df_translation_library.dll"
   },
   {
     "platform": "windows",
     "type": "cli",
     "df_checksum": null,
     "file_checksum": 906437355,
-    "url": "/update-data/store/patcher/cd8e2be236734a50/df_translation_cli.exe"
+    "url": "/update-data/store/patcher/0.2.4_c077aad5/df_translation_cli.exe"
   }
 ]
