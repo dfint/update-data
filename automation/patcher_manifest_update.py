@@ -6,7 +6,7 @@ import sys
 import tomllib
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urlunsplit
 from urllib.request import urlopen
 
 
@@ -14,6 +14,24 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = "automation/patcher_manifest_config.toml"
 MANIFEST_PATH = "metadata/patcher.json"
 MIRROR_PREFIX = "/update-data/"
+VERSION_SEGMENT_RE = re.compile(r"v?\d+(?:\.\d+)+(?:-[A-Za-z0-9_.-]+)?")
+
+
+def asset_dir_name(source_url):
+    """Build a `<version>_<short-hash>` directory name from the asset's base URL."""
+    parts = urlsplit(source_url)
+    base_path = parts.path.rsplit("/", 1)[0] if "/" in parts.path else ""
+    base_url = urlunsplit((parts.scheme, parts.netloc, base_path, parts.query, ""))
+    url_hash = hashlib.sha256(base_url.encode("utf-8")).hexdigest()[:8]
+
+    segments = [segment for segment in base_path.split("/") if segment]
+    version = next(
+        (segment for segment in reversed(segments) if VERSION_SEGMENT_RE.fullmatch(segment)),
+        "",
+    )
+    if not version and segments:
+        version = re.sub(r"[^A-Za-z0-9_.-]+", "_", segments[-1]).strip("_")
+    return f"{version}_{url_hash}" if version else url_hash
 
 
 class ChecksumMismatch(ValueError):
@@ -50,8 +68,7 @@ def read_config(path):
             or parts.fragment
         ):
             raise ValueError(f"Invalid HTTPS asset URL: {source_url!r}")
-        url_hash = hashlib.sha256(source_url.encode("utf-8")).hexdigest()[:16]
-        target = Path("store/patcher") / url_hash / filename
+        target = Path("store/patcher") / asset_dir_name(source_url) / filename
         if source_urls.setdefault(target, source_url) != source_url:
             raise ValueError(f"Asset path collision for {target}")
         entries.append((platform, asset_type, df_checksum, source_url, target))
