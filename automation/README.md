@@ -20,8 +20,9 @@ Each `(type, platform, df_checksum)` must be unique. Set the required
 Dwarf Fortress file. The generator writes fallback checksums as JSON `null`.
 
 The generator downloads the configured assets on every run. It saves each file
-under `store/patcher/<url-hash>/<filename>`, where `url-hash` is the first 16
-hex digits of the source URL’s SHA-256. It writes paths beginning with
+under `store/patcher/<version>_<url-hash>/<filename>`, where `<version>` is
+extracted from the URL path and `<url-hash>` is the first 8 hex digits of the
+SHA-256 of the source URL without the filename. It writes paths beginning with
 `/update-data/store/patcher/` in
 `metadata/patcher.json`. Prepend the chosen mirror's scheme and host to resolve
 a path. The numeric `file_checksum` is the CRC32 of the individual asset.

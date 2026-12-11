@@ -20,3 +20,8 @@ alternative-encodings = { index = "dfint" }
 name = "dfint"
 url = "https://dfint.github.io/pypi-index/"
 priority = "explicit"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
