@@ -129,7 +129,7 @@
     "text_set_csv": "/autobuild/translation_build/csv_text_set/Russian/dfint_dictionary.csv",
     "font": "/update-data/store/fonts/cp866r.png",
     "encoding": "/update-data/store/encodings/cp866.toml",
-    "checksum": 2214509262
+    "checksum": 1167174321
   },
   {
     "language": "Русский (cp1251)",
@@ -139,7 +139,7 @@
     "text_set_csv": "/autobuild/translation_build/csv_text_set/Russian%20(cp1251)/dfint_dictionary.csv",
     "font": "/update-data/store/fonts/cp1251.png",
     "encoding": "/update-data/store/encodings/cp1251.toml",
-    "checksum": 1333153281
+    "checksum": 1428033392
   },
   {
     "language": "Türkçe",
@@ -161,7 +161,7 @@
     "text_set_csv": "/autobuild/translation_build/csv_text_set/Ukrainian/dfint_dictionary.csv",
     "font": "/update-data/store/fonts/cp866u.png",
     "encoding": "/update-data/store/encodings/cp866u.toml",
-    "checksum": 123564080
+    "checksum": 1852198579
   },
   {
     "language": "Vietnamese",
