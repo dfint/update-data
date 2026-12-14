@@ -63,7 +63,7 @@
     "text_set_csv": "/autobuild/translation_build/csv_text_set/French/dfint_dictionary.csv",
     "font": "/update-data/store/fonts/cp859.png",
     "encoding": "/update-data/store/encodings/cp859.toml",
-    "checksum": 2960060988
+    "checksum": 736387311
   },
   {
     "language": "Italiano",
