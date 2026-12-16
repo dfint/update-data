@@ -3,28 +3,28 @@
     "platform": "linux",
     "type": "library",
     "df_checksum": null,
-    "file_checksum": 764081724,
-    "url": "/update-data/store/patcher/0.4.0_998e4045/libdf_translation_library.so"
+    "file_checksum": 1831691913,
+    "url": "/update-data/store/patcher/0.4.1_ab8ded1a/libdf_translation_library.so"
   },
   {
     "platform": "linux",
     "type": "cli",
     "df_checksum": null,
-    "file_checksum": 4253504232,
-    "url": "/update-data/store/patcher/0.4.0_998e4045/df_translation_cli"
+    "file_checksum": 21003468,
+    "url": "/update-data/store/patcher/0.4.1_ab8ded1a/df_translation_cli"
   },
   {
     "platform": "windows",
     "type": "library",
     "df_checksum": null,
-    "file_checksum": 3599603733,
-    "url": "/update-data/store/patcher/0.4.0_998e4045/df_translation_library.dll"
+    "file_checksum": 2933434621,
+    "url": "/update-data/store/patcher/0.4.1_ab8ded1a/df_translation_library.dll"
   },
   {
     "platform": "windows",
     "type": "cli",
     "df_checksum": null,
-    "file_checksum": 919814147,
-    "url": "/update-data/store/patcher/0.4.0_998e4045/df_translation_cli.exe"
+    "file_checksum": 2601365199,
+    "url": "/update-data/store/patcher/0.4.1_ab8ded1a/df_translation_cli.exe"
   }
 ]
