@@ -63,7 +63,7 @@
     "text_set_csv": "/autobuild/translation_build/csv_text_set/French/dfint_dictionary.csv",
     "font": "/update-data/store/fonts/cp859.png",
     "encoding": "/update-data/store/encodings/cp859.toml",
-    "checksum": 736387311
+    "checksum": 3873536745
   },
   {
     "language": "Italiano",
@@ -161,7 +161,7 @@
     "text_set_csv": "/autobuild/translation_build/csv_text_set/Ukrainian/dfint_dictionary.csv",
     "font": "/update-data/store/fonts/cp866u.png",
     "encoding": "/update-data/store/encodings/cp866u.toml",
-    "checksum": 1852198579
+    "checksum": 1634629551
   },
   {
     "language": "Vietnamese",
