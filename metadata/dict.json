@@ -103,6 +103,14 @@
     "checksum": 2869335934
   },
   {
+    "language": "Svenska",
+    "code": "sv",
+    "csv": "https://dfint.github.io/autobuild/translation_build/csv_with_objects/Swedish/dfint_dictionary.csv",
+    "font": "https://dfint.github.io/update-data/store/fonts/cp437.png",
+    "encoding": "https://dfint.github.io/update-data/store/encodings/cp437.toml",
+    "checksum": 392120503
+  },
+  {
     "language": "Türkçe",
     "code": "tr",
     "csv": "https://dfint.github.io/autobuild/translation_build/csv_with_objects/Turkish/dfint_dictionary.csv",

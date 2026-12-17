@@ -142,6 +142,17 @@
     "checksum": 1428033392
   },
   {
+    "language": "Svenska",
+    "code": "sv",
+    "hardcoded_csv": "/autobuild/translation_build/csv/Swedish/dfint_dictionary.csv",
+    "objects_csv": "/autobuild/translation_build/csv_objects/Swedish/dfint_dictionary.csv",
+    "lua_csv": "/autobuild/translation_build/csv_lua/Swedish/dfint_dictionary.csv",
+    "text_set_csv": "/autobuild/translation_build/csv_text_set/Swedish/dfint_dictionary.csv",
+    "font": "/update-data/store/fonts/cp437.png",
+    "encoding": "/update-data/store/encodings/cp437.toml",
+    "checksum": 949682599
+  },
+  {
     "language": "Türkçe",
     "code": "tr",
     "hardcoded_csv": "/autobuild/translation_build/csv/Turkish/dfint_dictionary.csv",
