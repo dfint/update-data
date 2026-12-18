@@ -1,0 +1,18 @@
+[metadata]
+name = "dfint localization hook offsets"
+version = "53.18 other win64"
+checksum = 0x6B22898E
+
+[offsets]
+string_copy_n = 0x70E10
+string_append_n = 0x70F50
+std_string_ctor = 0x69730
+addst = 0xAF3270
+addst_top = 0xAF3350
+addst_flag = 0xAF3180
+standardstringentry = 0xC516A0
+simplify_string = 0x546680
+upper_case_string = 0x5469C0
+lower_case_string = 0x546820
+capitalize_string_words = 0x546B60
+capitalize_string_first_word = 0x546DF0
