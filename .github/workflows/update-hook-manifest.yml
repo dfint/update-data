@@ -7,6 +7,7 @@ on:
     paths:
       - 'automation/hook_manifest_update.py'
       - 'automation/hook_manifest_add.py'
+      - 'automation/hook_manifest_add.toml'
       - 'automation/pyproject.toml'
       - 'automation/uv.lock'
       - 'store/encodings/*'
@@ -20,6 +21,7 @@ on:
     paths:
       - 'automation/hook_manifest_update.py'
       - 'automation/hook_manifest_add.py'
+      - 'automation/hook_manifest_add.toml'
       - 'automation/pyproject.toml'
       - 'automation/uv.lock'
       - 'store/encodings/*'

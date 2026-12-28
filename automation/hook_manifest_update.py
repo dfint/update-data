@@ -4,53 +4,43 @@ from pathlib import Path
 
 from utils import get_from_url
 
-repo_root = Path(__file__).parent.parent
-DEFAULT_MIRROR = "https://dfint.github.io"
+repo_root = Path(__file__).parent.parent.resolve()
+HOST_PREFIX = "https://dfint.github.io/update-data/"
+PATH_PREFIX = "/update-data/"
 
 
-def recalculate_v2_manifest():
-    print("Recalculating checksums for manifest v2:")
-    path = repo_root / "metadata/hook_v2.json"
+def read_asset(ref: str, expected_prefix: str) -> bytes:
+    """Read an asset from the local repository when it matches the expected prefix."""
+    if ref.startswith(expected_prefix):
+        rel = ref.removeprefix(expected_prefix)
+        local_path = (repo_root / rel).resolve()
+        if not local_path.is_relative_to(repo_root):
+            raise ValueError(f"Asset path escapes repository root: {ref}")
+        return local_path.read_bytes()
+
+    if expected_prefix == HOST_PREFIX and ref.startswith(("http://", "https://")):
+        return get_from_url(ref)
+
+    raise ValueError(f"Unexpected asset reference {ref!r} (expected prefix {expected_prefix!r})")
+
+
+def recalculate_manifest(manifest_rel_path: str, label: str, expected_prefix: str) -> None:
+    print(f"Recalculating checksums for manifest {label}:")
+    path = repo_root / manifest_rel_path
     manifest = json.loads(path.read_text(encoding="utf-8"))
 
     for item in manifest:
-        print(f"Recalculating checksum for {item["df"]=}...")
+        print(f"Recalculating checksum for {item['df']=}...")
         try:
             data = (
-                get_from_url(item["lib"])
-                + get_from_url(item["config"])
-                + get_from_url(item["offsets"])
-                + get_from_url(item["dfhooks"])
+                read_asset(item["lib"], expected_prefix)
+                + read_asset(item["config"], expected_prefix)
+                + read_asset(item["offsets"], expected_prefix)
+                + read_asset(item["dfhooks"], expected_prefix)
             )
-            checksum = binascii.crc32(data)
-            item["checksum"] = checksum
+            item["checksum"] = binascii.crc32(data)
         except Exception:
-            print(f"Failed on recalculation {item["df"]=}")
-            raise
-
-    path.write_text(
-        json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8"
-    )
-
-
-def recalculate_v3_manifest():
-    print("Recalculating checksums for manifest v3:")
-    path = repo_root / "metadata/hook_v3.json"
-    manifest = json.loads(path.read_text(encoding="utf-8"))
-
-    for item in manifest:
-        print(f"Recalculating checksum for {item["df"]=}...")
-        try:
-            data = (
-                get_from_url(DEFAULT_MIRROR + item["lib"])
-                + get_from_url(DEFAULT_MIRROR + item["config"])
-                + get_from_url(DEFAULT_MIRROR + item["offsets"])
-                + get_from_url(DEFAULT_MIRROR + item["dfhooks"])
-            )
-            checksum = binascii.crc32(data)
-            item["checksum"] = checksum
-        except Exception:
-            print(f"Failed on recalculation {item["df"]=}")
+            print(f"Failed on recalculation {item['df']=}")
             raise
 
     path.write_text(
@@ -59,8 +49,8 @@ def recalculate_v3_manifest():
 
 
 def main():
-    recalculate_v2_manifest()
-    recalculate_v3_manifest()
+    recalculate_manifest("metadata/hook_v2.json", "v2", HOST_PREFIX)
+    recalculate_manifest("metadata/hook_v3.json", "v3", PATH_PREFIX)
 
 
 if __name__ == "__main__":
