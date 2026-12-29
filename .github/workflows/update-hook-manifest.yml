@@ -13,6 +13,8 @@ on:
       - 'store/encodings/*'
       - 'store/fonts/*'
       - 'store/offsets/*'
+      - 'store/config.toml'
+      - 'store/libs/**'
       - 'metadata/hook*.json'
       - '.github/workflows/update-hook-manifest.yml'
   pull_request:
@@ -27,6 +29,8 @@ on:
       - 'store/encodings/*'
       - 'store/fonts/*'
       - 'store/offsets/*'
+      - 'store/config.toml'
+      - 'store/libs/**'
       - 'metadata/hook*.json'
       - '.github/workflows/update-hook-manifest.yml'
 

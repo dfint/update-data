@@ -1,5 +1,6 @@
 import binascii
 import json
+import tomllib
 from pathlib import Path
 
 from utils import get_from_url
@@ -48,9 +49,41 @@ def recalculate_manifest(manifest_rel_path: str, label: str, expected_prefix: st
     )
 
 
+def update_latest_manifest(
+    root: Path = repo_root,
+    config_rel_path: str = "automation/hook_manifest_add.toml",
+    output_rel_path: str = "metadata/hook_latest.json",
+) -> None:
+    print("Updating latest hook manifest:")
+    config_path = root / config_rel_path
+    add_config = tomllib.loads(config_path.read_text(encoding="utf-8"))
+
+    latest: dict[str, dict[str, str | int]] = {}
+    config_ref = f"{PATH_PREFIX}store/config.toml"
+    config_bytes = (root / "store/config.toml").read_bytes()
+
+    for platform in ("win64", "linux64"):
+        section = add_config[platform]
+        lib_rel = f"store/libs/hook/{section['lib']}"
+        dfhooks_rel = f"store/libs/dfhooks/{section['dfhooks']}"
+        data = (root / lib_rel).read_bytes() + config_bytes + (root / dfhooks_rel).read_bytes()
+        latest[platform] = {
+            "checksum": binascii.crc32(data),
+            "lib": f"{PATH_PREFIX}{lib_rel}",
+            "config": config_ref,
+            "dfhooks": f"{PATH_PREFIX}{dfhooks_rel}",
+        }
+
+    output_path = root / output_rel_path
+    output_path.write_text(
+        json.dumps(latest, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
+
+
 def main():
     recalculate_manifest("metadata/hook_v2.json", "v2", HOST_PREFIX)
     recalculate_manifest("metadata/hook_v3.json", "v3", PATH_PREFIX)
+    update_latest_manifest()
 
 
 if __name__ == "__main__":
