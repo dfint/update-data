@@ -1075,25 +1075,25 @@
   },
   {
     "df": 2917877332,
-    "checksum": 810420271,
+    "checksum": 3285116522,
     "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
     "offsets": "/update-data/store/offsets/53.18_other_linux64.toml"
   },
   {
     "df": 1797425550,
-    "checksum": 1567393660,
+    "checksum": 1024191849,
     "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
     "offsets": "/update-data/store/offsets/53.18_other_win64.toml"
   },
   {
     "df": 3299875780,
-    "checksum": 2645478072,
+    "checksum": 948997128,
     "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
     "offsets": "/update-data/store/offsets/53.18_steam_linux64.toml"
   },
   {
     "df": 1797423468,
-    "checksum": 2967181496,
+    "checksum": 1121580425,
     "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
     "offsets": "/update-data/store/offsets/53.18_steam_win64.toml"
   }

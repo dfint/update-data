@@ -4,6 +4,7 @@ version = "53.18 steam linux64"
 checksum = 0xC4B01BC4
 
 [offsets]
+add_string = 0x6A4460
 utf_input = 0x38d
 
 [symbols]

@@ -4,6 +4,7 @@ version = "53.18 other linux64"
 checksum = 0xADEB4654
 
 [offsets]
+add_string = 0x6A2CC0
 utf_input = 0x38d
 
 [symbols]

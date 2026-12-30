@@ -10,6 +10,7 @@ std_string_ctor = 0x69730
 addst = 0xAF3270
 addst_top = 0xAF3350
 addst_flag = 0xAF3180
+add_string = 0xBCCB0
 standardstringentry = 0xC516A0
 simplify_string = 0x546680
 upper_case_string = 0x5469C0
