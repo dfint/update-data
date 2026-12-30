@@ -1441,11 +1441,11 @@
   },
   {
     "df": 1797425550,
-    "checksum": 681080476,
+    "checksum": 3480927487,
     "lib": "https://dfint.github.io/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
     "config": "https://dfint.github.io/update-data/store/config.toml",
     "offsets": "https://dfint.github.io/update-data/store/offsets/53.18_other_win64.toml",
-    "dfhooks": "https://dfint.github.io/update-data/store/libs/dfhooks/2026-05-22/dfhooks.dll"
+    "dfhooks": "https://dfint.github.io/update-data/store/libs/dfhooks/2026-11-10/dfhooks.dll"
   },
   {
     "df": 3299875780,
@@ -1457,10 +1457,10 @@
   },
   {
     "df": 1797423468,
-    "checksum": 1409096936,
+    "checksum": 3021985419,
     "lib": "https://dfint.github.io/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
     "config": "https://dfint.github.io/update-data/store/config.toml",
     "offsets": "https://dfint.github.io/update-data/store/offsets/53.18_steam_win64.toml",
-    "dfhooks": "https://dfint.github.io/update-data/store/libs/dfhooks/2026-05-22/dfhooks.dll"
+    "dfhooks": "https://dfint.github.io/update-data/store/libs/dfhooks/2026-11-10/dfhooks.dll"
   }
 ]
