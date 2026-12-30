@@ -1,14 +1,10 @@
 {
   "win64": {
-    "checksum": 1880685205,
-    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
-    "config": "/update-data/store/config.toml",
-    "dfhooks": "/update-data/store/libs/dfhooks/2026-11-10/dfhooks.dll"
+    "checksum": 2269529646,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll"
   },
   "linux64": {
-    "checksum": 3286908752,
-    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
-    "config": "/update-data/store/config.toml",
-    "dfhooks": "/update-data/store/libs/dfhooks/2026-05-22/libdfhooks.so"
+    "checksum": 1329038738,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so"
   }
 }
