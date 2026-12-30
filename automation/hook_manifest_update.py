@@ -30,6 +30,7 @@ def recalculate_manifest(
     label: str,
     expected_prefix: str,
     include_config: bool = True,
+    include_dfhooks: bool = True,
 ) -> None:
     print(f"Recalculating checksums for manifest {label}:")
     path = repo_root / manifest_rel_path
@@ -42,7 +43,8 @@ def recalculate_manifest(
             if include_config:
                 data += read_asset(item["config"], expected_prefix)
             data += read_asset(item["offsets"], expected_prefix)
-            data += read_asset(item["dfhooks"], expected_prefix)
+            if include_dfhooks:
+                data += read_asset(item["dfhooks"], expected_prefix)
             item["checksum"] = binascii.crc32(data)
         except Exception:
             print(f"Failed on recalculation {item['df']=}")
@@ -67,11 +69,35 @@ def update_latest_manifest(
     for platform in ("win64", "linux64"):
         section = add_config[platform]
         lib_rel = f"store/libs/hook/{section['lib']}"
-        dfhooks_rel = f"store/libs/dfhooks/{section['dfhooks']}"
-        data = (root / lib_rel).read_bytes() + (root / dfhooks_rel).read_bytes()
+        data = (root / lib_rel).read_bytes()
         latest[platform] = {
             "checksum": binascii.crc32(data),
             "lib": f"{PATH_PREFIX}{lib_rel}",
+        }
+
+    output_path = root / output_rel_path
+    output_path.write_text(
+        json.dumps(latest, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
+
+
+def update_dfhooks_latest_manifest(
+    root: Path = repo_root,
+    config_rel_path: str = "automation/hook_manifest_add.toml",
+    output_rel_path: str = "metadata/dfhooks_latest.json",
+) -> None:
+    print("Updating latest dfhooks manifest:")
+    config_path = root / config_rel_path
+    add_config = tomllib.loads(config_path.read_text(encoding="utf-8"))
+
+    latest: dict[str, dict[str, str | int]] = {}
+
+    for platform in ("win64", "linux64"):
+        section = add_config[platform]
+        dfhooks_rel = f"store/libs/dfhooks/{section['dfhooks']}"
+        data = (root / dfhooks_rel).read_bytes()
+        latest[platform] = {
+            "checksum": binascii.crc32(data),
             "dfhooks": f"{PATH_PREFIX}{dfhooks_rel}",
         }
 
@@ -84,8 +110,15 @@ def update_latest_manifest(
 def main():
     recalculate_manifest("metadata/hook_v2.json", "v2", HOST_PREFIX)
     recalculate_manifest("metadata/hook_v3.json", "v3", PATH_PREFIX)
-    recalculate_manifest("metadata/hook_v4.json", "v4", PATH_PREFIX, include_config=False)
+    recalculate_manifest(
+        "metadata/hook_v4.json",
+        "v4",
+        PATH_PREFIX,
+        include_config=False,
+        include_dfhooks=False,
+    )
     update_latest_manifest()
+    update_dfhooks_latest_manifest()
 
 
 if __name__ == "__main__":

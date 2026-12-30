@@ -60,7 +60,6 @@ class ConfigItem(NamedTuple):
             "checksum": self.payload_checksum_v4,
             "lib": self.hook_lib_url,
             "offsets": self.offsets_url,
-            "dfhooks": self.dfhooks_url,
         }
 
 
@@ -79,7 +78,7 @@ def add_maifest_entry(hook_path: str, config_file_name: str, offsets_file_name: 
     offsets_data = toml.loads(res_offsets.decode(encoding="utf-8"))
     df_checksum = offsets_data["metadata"]["checksum"]
     payload_checksum = crc32(res_hook + res_config + res_offsets + res_dfhooks)
-    payload_checksum_v4 = crc32(res_hook + res_offsets + res_dfhooks)
+    payload_checksum_v4 = crc32(res_hook + res_offsets)
 
     config_item = ConfigItem(
         df_checksum,
