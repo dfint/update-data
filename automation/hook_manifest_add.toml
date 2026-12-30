@@ -1,7 +1,7 @@
 [win64]
-lib = "0.5.0/hook_0.5.0.dll"
+lib = "0.4.1/hook_0.4.1.dll"
 dfhooks = "2026-11-10/dfhooks.dll"
 
 [linux64]
-lib = "0.5.0/hook_0.5.0.so"
+lib = "0.4.1/hook_0.4.1.so"
 dfhooks = "2026-05-22/libdfhooks.so"
