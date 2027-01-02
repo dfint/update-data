@@ -1,0 +1,30 @@
+[
+  {
+    "platform": "linux",
+    "type": "library",
+    "df_checksum": null,
+    "file_checksum": 2208138489,
+    "url": "/update-data/store/patcher/0.6.1_2baf24ba/libdf_translation_library.so"
+  },
+  {
+    "platform": "linux",
+    "type": "cli",
+    "df_checksum": null,
+    "file_checksum": 616627833,
+    "url": "/update-data/store/patcher/0.6.1_2baf24ba/df_translation_cli"
+  },
+  {
+    "platform": "windows",
+    "type": "library",
+    "df_checksum": null,
+    "file_checksum": 3403220679,
+    "url": "/update-data/store/patcher/0.6.1_2baf24ba/df_translation_library.dll"
+  },
+  {
+    "platform": "windows",
+    "type": "cli",
+    "df_checksum": null,
+    "file_checksum": 1422838122,
+    "url": "/update-data/store/patcher/0.6.1_2baf24ba/df_translation_cli.exe"
+  }
+]

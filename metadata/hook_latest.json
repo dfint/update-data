@@ -1,0 +1,10 @@
+{
+  "win64": {
+    "checksum": 2234988947,
+    "lib": "/update-data/store/libs/hook/0.5.0/hook_0.5.0.dll"
+  },
+  "linux64": {
+    "checksum": 1563324123,
+    "lib": "/update-data/store/libs/hook/0.5.0/hook_0.5.0.so"
+  }
+}

@@ -1,0 +1,1100 @@
+[
+  {
+    "df": 1695011268,
+    "checksum": 1809140733,
+    "lib": "/update-data/store/libs/hook/0.1.0/hook_0.1.0.dll",
+    "offsets": "/update-data/store/offsets/50.10_classic_win64.toml"
+  },
+  {
+    "df": 1695008478,
+    "checksum": 1659496056,
+    "lib": "/update-data/store/libs/hook/0.1.0/hook_0.1.0.dll",
+    "offsets": "/update-data/store/offsets/50.10_itchio_win64.toml"
+  },
+  {
+    "df": 1695006380,
+    "checksum": 3285134718,
+    "lib": "/update-data/store/libs/hook/0.1.0/hook_0.1.0.dll",
+    "offsets": "/update-data/store/offsets/50.10_steam_win64.toml"
+  },
+  {
+    "df": 1408469667,
+    "checksum": 1809781473,
+    "lib": "/update-data/store/libs/hook/0.1.0/hook_0.1.0.so",
+    "offsets": "/update-data/store/offsets/50.10_classic_linux64.toml"
+  },
+  {
+    "df": 2153814425,
+    "checksum": 1486198189,
+    "lib": "/update-data/store/libs/hook/0.1.0/hook_0.1.0.so",
+    "offsets": "/update-data/store/offsets/50.10_itchio_linux64.toml"
+  },
+  {
+    "df": 1696135234,
+    "checksum": 3544848916,
+    "lib": "/update-data/store/libs/hook/0.1.1/hook_0.1.1.dll",
+    "offsets": "/update-data/store/offsets/50.11_steam_win64.toml"
+  },
+  {
+    "df": 1696136250,
+    "checksum": 53325757,
+    "lib": "/update-data/store/libs/hook/0.1.1/hook_0.1.1.dll",
+    "offsets": "/update-data/store/offsets/50.11_itchio_win64.toml"
+  },
+  {
+    "df": 1696138628,
+    "checksum": 3247472165,
+    "lib": "/update-data/store/libs/hook/0.1.1/hook_0.1.1.dll",
+    "offsets": "/update-data/store/offsets/50.11_classic_win64.toml"
+  },
+  {
+    "df": 26452769,
+    "checksum": 1004230571,
+    "lib": "/update-data/store/libs/hook/0.1.1/hook_0.1.1.so",
+    "offsets": "/update-data/store/offsets/50.11_classic_linux64.toml"
+  },
+  {
+    "df": 3379072297,
+    "checksum": 1660811213,
+    "lib": "/update-data/store/libs/hook/0.1.1/hook_0.1.1.so",
+    "offsets": "/update-data/store/offsets/50.11_itchio_linux64.toml"
+  },
+  {
+    "df": 1828862929,
+    "checksum": 2438464566,
+    "lib": "/update-data/store/libs/hook/0.1.1/hook_0.1.1.so",
+    "offsets": "/update-data/store/offsets/50.11_steam_linux64.toml"
+  },
+  {
+    "df": 1709713517,
+    "checksum": 1851780291,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.dll",
+    "offsets": "/update-data/store/offsets/50.12_steam_win64.toml"
+  },
+  {
+    "df": 1709717368,
+    "checksum": 2331053300,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.dll",
+    "offsets": "/update-data/store/offsets/50.12_itchio_win64.toml"
+  },
+  {
+    "df": 1709719983,
+    "checksum": 33643600,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.dll",
+    "offsets": "/update-data/store/offsets/50.12_classic_win64.toml"
+  },
+  {
+    "df": 768338988,
+    "checksum": 3079223945,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.so",
+    "offsets": "/update-data/store/offsets/50.12_steam_linux64.toml"
+  },
+  {
+    "df": 1394744997,
+    "checksum": 893296160,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.so",
+    "offsets": "/update-data/store/offsets/50.12_itchio_linux64.toml"
+  },
+  {
+    "df": 445643784,
+    "checksum": 3626411284,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.so",
+    "offsets": "/update-data/store/offsets/50.12_classic_linux64.toml"
+  },
+  {
+    "df": 1713726302,
+    "checksum": 3450124251,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.dll",
+    "offsets": "/update-data/store/offsets/50.13_steam_win64.toml"
+  },
+  {
+    "df": 1713730104,
+    "checksum": 841047855,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.dll",
+    "offsets": "/update-data/store/offsets/50.13_classic_win64.toml"
+  },
+  {
+    "df": 1571398539,
+    "checksum": 3237206700,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.so",
+    "offsets": "/update-data/store/offsets/50.13_steam_linux64.toml"
+  },
+  {
+    "df": 1154905022,
+    "checksum": 1305580234,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.so",
+    "offsets": "/update-data/store/offsets/50.13_classic_linux64.toml"
+  },
+  {
+    "df": 1713728445,
+    "checksum": 104708901,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.dll",
+    "offsets": "/update-data/store/offsets/50.13_itchio_win64.toml"
+  },
+  {
+    "df": 323613002,
+    "checksum": 2342162436,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.so",
+    "offsets": "/update-data/store/offsets/50.13_itchio_linux64.toml"
+  },
+  {
+    "df": 1725464066,
+    "checksum": 1354993080,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.dll",
+    "offsets": "/update-data/store/offsets/50.14_steam_win64.toml"
+  },
+  {
+    "df": 2840442142,
+    "checksum": 1107717150,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.so",
+    "offsets": "/update-data/store/offsets/50.14_steam_linux64.toml"
+  },
+  {
+    "df": 1725458134,
+    "checksum": 318768347,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.dll",
+    "offsets": "/update-data/store/offsets/50.14_itchio_win64.toml"
+  },
+  {
+    "df": 1477479480,
+    "checksum": 1403343574,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.so",
+    "offsets": "/update-data/store/offsets/50.14_itchio_linux64.toml"
+  },
+  {
+    "df": 1725459945,
+    "checksum": 717570198,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.dll",
+    "offsets": "/update-data/store/offsets/50.14_classic_win64.toml"
+  },
+  {
+    "df": 4097662057,
+    "checksum": 2680361072,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.so",
+    "offsets": "/update-data/store/offsets/50.14_classic_linux64.toml"
+  },
+  {
+    "df": 1733940061,
+    "checksum": 616955665,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.dll",
+    "offsets": "/update-data/store/offsets/50.15_steam_win64.toml"
+  },
+  {
+    "df": 1733947560,
+    "checksum": 2092503267,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.dll",
+    "offsets": "/update-data/store/offsets/50.15_classic_win64.toml"
+  },
+  {
+    "df": 3065067904,
+    "checksum": 3252610566,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.so",
+    "offsets": "/update-data/store/offsets/50.15_steam_linux64.toml"
+  },
+  {
+    "df": 4034496715,
+    "checksum": 4184346853,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.so",
+    "offsets": "/update-data/store/offsets/50.15_classic_linux64.toml"
+  },
+  {
+    "df": 1733942734,
+    "checksum": 985204511,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.dll",
+    "offsets": "/update-data/store/offsets/50.15_itchio_win64.toml"
+  },
+  {
+    "df": 4291452751,
+    "checksum": 745043241,
+    "lib": "/update-data/store/libs/hook/0.1.3/hook_0.1.3.so",
+    "offsets": "/update-data/store/offsets/50.15_itchio_linux64.toml"
+  },
+  {
+    "df": 1737553817,
+    "checksum": 3522230344,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.02_steam_win64.toml"
+  },
+  {
+    "df": 2956064619,
+    "checksum": 3202415958,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.02_steam_linux64.toml"
+  },
+  {
+    "df": 560768974,
+    "checksum": 1672875567,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.02_classic_linux64.toml"
+  },
+  {
+    "df": 1737558669,
+    "checksum": 1373344129,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.02_classic_win64.toml"
+  },
+  {
+    "df": 395516615,
+    "checksum": 3517146737,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.02_itchio_linux64.toml"
+  },
+  {
+    "df": 1733942734,
+    "checksum": 1970178526,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.02_itchio_win64.toml"
+  },
+  {
+    "df": 1740796815,
+    "checksum": 4033136283,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.01_steam_linux64.toml"
+  },
+  {
+    "df": 1737455006,
+    "checksum": 2964186696,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.01_steam_win64.toml"
+  },
+  {
+    "df": 2733035973,
+    "checksum": 752695502,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.03_steam_linux64.toml"
+  },
+  {
+    "df": 1737822220,
+    "checksum": 2176433010,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.03_steam_win64.toml"
+  },
+  {
+    "df": 3087478564,
+    "checksum": 3114784065,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.03_itchio_linux64.toml"
+  },
+  {
+    "df": 1737827645,
+    "checksum": 2147837731,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.03_itchio_win64.toml"
+  },
+  {
+    "df": 1737990858,
+    "checksum": 1437691318,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.04_steam_win64.toml"
+  },
+  {
+    "df": 931762984,
+    "checksum": 2955742342,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.04_steam_linux64.toml"
+  },
+  {
+    "df": 1739120267,
+    "checksum": 2145369474,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.05_steam_win64.toml"
+  },
+  {
+    "df": 588606987,
+    "checksum": 2187001762,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.05_steam_linux64.toml"
+  },
+  {
+    "df": 1739125170,
+    "checksum": 656715542,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.05_classic_win64.toml"
+  },
+  {
+    "df": 3425162041,
+    "checksum": 1267991554,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.05_classic_linux64.toml"
+  },
+  {
+    "df": 768668147,
+    "checksum": 3166586591,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.05_itchio_linux64.toml"
+  },
+  {
+    "df": 1739123412,
+    "checksum": 809413917,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.05_itchio_win64.toml"
+  },
+  {
+    "df": 3977824944,
+    "checksum": 2891944018,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.06_steam_linux64.toml"
+  },
+  {
+    "df": 1740483785,
+    "checksum": 2410603886,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.06_steam_win64.toml"
+  },
+  {
+    "df": 2882289984,
+    "checksum": 1001548070,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.06_classic_linux64.toml"
+  },
+  {
+    "df": 1740487890,
+    "checksum": 985341253,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.06_classic_win64.toml"
+  },
+  {
+    "df": 170125547,
+    "checksum": 4232549867,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.06_itchio_linux64.toml"
+  },
+  {
+    "df": 1740485983,
+    "checksum": 1469481303,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.06_itchio_win64.toml"
+  },
+  {
+    "df": 4280812258,
+    "checksum": 3594819595,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.07_classic_linux64.toml"
+  },
+  {
+    "df": 1741623156,
+    "checksum": 3790198749,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.07_classic_win64.toml"
+  },
+  {
+    "df": 726612865,
+    "checksum": 4258215873,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.07_itchio_linux64.toml"
+  },
+  {
+    "df": 1741620776,
+    "checksum": 737707258,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.07_itchio_win64.toml"
+  },
+  {
+    "df": 1000982670,
+    "checksum": 45063183,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.07_steam_linux64.toml"
+  },
+  {
+    "df": 1741618673,
+    "checksum": 665096958,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.07_steam_win64.toml"
+  },
+  {
+    "df": 4201311109,
+    "checksum": 516257602,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.08_classic_linux64.toml"
+  },
+  {
+    "df": 1741858890,
+    "checksum": 3308657710,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.08_classic_win64.toml"
+  },
+  {
+    "df": 294449408,
+    "checksum": 2826889284,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.08_itchio_linux64.toml"
+  },
+  {
+    "df": 1741857081,
+    "checksum": 3648025667,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.08_itchio_win64.toml"
+  },
+  {
+    "df": 802066501,
+    "checksum": 114927913,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.08_steam_linux64.toml"
+  },
+  {
+    "df": 1741854976,
+    "checksum": 964151488,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.08_steam_win64.toml"
+  },
+  {
+    "df": 66920544,
+    "checksum": 115826910,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.10_itchio_linux64.toml"
+  },
+  {
+    "df": 1743677608,
+    "checksum": 1398187055,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.10_itchio_win64.toml"
+  },
+  {
+    "df": 20434514,
+    "checksum": 795829465,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.10_steam_linux64.toml"
+  },
+  {
+    "df": 1743674585,
+    "checksum": 798076272,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.10_steam_win64.toml"
+  },
+  {
+    "df": 1359699606,
+    "checksum": 3023451909,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.10_classic_linux64.toml"
+  },
+  {
+    "df": 1743680313,
+    "checksum": 2851299376,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.10_classic_win64.toml"
+  },
+  {
+    "df": 3960651951,
+    "checksum": 3672765599,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.11_other_linux64.toml"
+  },
+  {
+    "df": 1745168349,
+    "checksum": 2771615272,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.11_other_win64.toml"
+  },
+  {
+    "df": 1129244454,
+    "checksum": 58048319,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.11_steam_linux64.toml"
+  },
+  {
+    "df": 1745170253,
+    "checksum": 3294687114,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.11_steam_win64.toml"
+  },
+  {
+    "df": 995831553,
+    "checksum": 2964129727,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.12_other_linux64.toml"
+  },
+  {
+    "df": 1750927255,
+    "checksum": 1293291808,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.12_other_win64.toml"
+  },
+  {
+    "df": 2465140022,
+    "checksum": 3985627869,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.12_steam_linux64.toml"
+  },
+  {
+    "df": 1750925751,
+    "checksum": 2171496313,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.12_steam_win64.toml"
+  },
+  {
+    "df": 946496091,
+    "checksum": 1111064809,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.13_other_linux64.toml"
+  },
+  {
+    "df": 1750975758,
+    "checksum": 1048039008,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.13_other_win64.toml"
+  },
+  {
+    "df": 421268077,
+    "checksum": 3397130494,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/51.13_steam_linux64.toml"
+  },
+  {
+    "df": 1750977960,
+    "checksum": 1420148844,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/51.13_steam_win64.toml"
+  },
+  {
+    "df": 1690187460,
+    "checksum": 2145818438,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/52.01_other_linux64.toml"
+  },
+  {
+    "df": 1753088942,
+    "checksum": 52778185,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/52.01_other_win64.toml"
+  },
+  {
+    "df": 2562047900,
+    "checksum": 3525837862,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/52.01_steam_linux64.toml"
+  },
+  {
+    "df": 1753084949,
+    "checksum": 3859691162,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/52.01_steam_win64.toml"
+  },
+  {
+    "df": 4063509578,
+    "checksum": 1484217755,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/52.02_other_linux64.toml"
+  },
+  {
+    "df": 1753348076,
+    "checksum": 3155900352,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/52.02_other_win64.toml"
+  },
+  {
+    "df": 760302936,
+    "checksum": 4043465983,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/52.02_steam_linux64.toml"
+  },
+  {
+    "df": 1753344832,
+    "checksum": 1719700933,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/52.02_steam_win64.toml"
+  },
+  {
+    "df": 4186576355,
+    "checksum": 1362631492,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/52.03_other_linux64.toml"
+  },
+  {
+    "df": 1754570374,
+    "checksum": 1485536046,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/52.03_other_win64.toml"
+  },
+  {
+    "df": 854905105,
+    "checksum": 3912691957,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/52.03_steam_linux64.toml"
+  },
+  {
+    "df": 1754568189,
+    "checksum": 3715735931,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/52.03_steam_win64.toml"
+  },
+  {
+    "df": 590041326,
+    "checksum": 599889253,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/52.04_steam_linux64.toml"
+  },
+  {
+    "df": 1756397717,
+    "checksum": 3095034953,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/52.04_steam_win64.toml"
+  },
+  {
+    "df": 851631601,
+    "checksum": 2575603433,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/52.04_other_linux64.toml"
+  },
+  {
+    "df": 1756400607,
+    "checksum": 2387109422,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/52.04_other_win64.toml"
+  },
+  {
+    "df": 2355443719,
+    "checksum": 769625868,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/52.05_other_linux64.toml"
+  },
+  {
+    "df": 1758876495,
+    "checksum": 1270041069,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/52.05_other_win64.toml"
+  },
+  {
+    "df": 2747361853,
+    "checksum": 1775812338,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/52.05_steam_linux64.toml"
+  },
+  {
+    "df": 1758874855,
+    "checksum": 732789617,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/52.05_steam_win64.toml"
+  },
+  {
+    "df": 1745475494,
+    "checksum": 3237047493,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.01_other_linux64.toml"
+  },
+  {
+    "df": 1762075834,
+    "checksum": 2108828511,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.01_other_win64.toml"
+  },
+  {
+    "df": 4115339042,
+    "checksum": 3153201967,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.01_steam_linux64.toml"
+  },
+  {
+    "df": 1762041563,
+    "checksum": 2959215274,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.01_steam_win64.toml"
+  },
+  {
+    "df": 2430684929,
+    "checksum": 1078678043,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.02_other_linux64.toml"
+  },
+  {
+    "df": 1762269077,
+    "checksum": 134494596,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.02_other_win64.toml"
+  },
+  {
+    "df": 1644411201,
+    "checksum": 2277920282,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.02_steam_linux64.toml"
+  },
+  {
+    "df": 1762266032,
+    "checksum": 1893852068,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.02_steam_win64.toml"
+  },
+  {
+    "df": 532396091,
+    "checksum": 3992653841,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.03_other_linux64.toml"
+  },
+  {
+    "df": 1762776039,
+    "checksum": 4075135367,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.03_other_win64.toml"
+  },
+  {
+    "df": 2736071360,
+    "checksum": 4099509245,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.03_steam_linux64.toml"
+  },
+  {
+    "df": 1762772974,
+    "checksum": 3215223574,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.03_steam_win64.toml"
+  },
+  {
+    "df": 2204521699,
+    "checksum": 1297953778,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.04_other_linux64.toml"
+  },
+  {
+    "df": 1763408733,
+    "checksum": 3848601746,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.04_other_win64.toml"
+  },
+  {
+    "df": 4003500408,
+    "checksum": 2589448846,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.04_steam_linux64.toml"
+  },
+  {
+    "df": 1763405734,
+    "checksum": 2491277242,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.04_steam_win64.toml"
+  },
+  {
+    "df": 3924350731,
+    "checksum": 1096141597,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.05_other_linux64.toml"
+  },
+  {
+    "df": 1763466131,
+    "checksum": 779547506,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.05_other_win64.toml"
+  },
+  {
+    "df": 3104306999,
+    "checksum": 2386400993,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.05_steam_linux64.toml"
+  },
+  {
+    "df": 1763461512,
+    "checksum": 1624485878,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.05_steam_win64.toml"
+  },
+  {
+    "df": 2562285467,
+    "checksum": 3432426810,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.06_other_linux64.toml"
+  },
+  {
+    "df": 1763911535,
+    "checksum": 849577969,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.06_other_win64.toml"
+  },
+  {
+    "df": 2442209524,
+    "checksum": 2684529660,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.06_steam_linux64.toml"
+  },
+  {
+    "df": 1763900468,
+    "checksum": 3574949507,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.06_steam_win64.toml"
+  },
+  {
+    "df": 114903052,
+    "checksum": 1382213479,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.07_other_linux64.toml"
+  },
+  {
+    "df": 1765740479,
+    "checksum": 3495054879,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.07_other_win64.toml"
+  },
+  {
+    "df": 335755519,
+    "checksum": 2078310294,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.07_steam_linux64.toml"
+  },
+  {
+    "df": 1765723767,
+    "checksum": 1295993371,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.07_steam_win64.toml"
+  },
+  {
+    "df": 2587072869,
+    "checksum": 3001056934,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.08_other_linux64.toml"
+  },
+  {
+    "df": 1766152826,
+    "checksum": 2986920532,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.08_other_win64.toml"
+  },
+  {
+    "df": 1567370128,
+    "checksum": 3071044603,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.08_steam_linux64.toml"
+  },
+  {
+    "df": 1766149976,
+    "checksum": 242545743,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.08_steam_win64.toml"
+  },
+  {
+    "df": 642416674,
+    "checksum": 1764856262,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.09_other_linux64.toml"
+  },
+  {
+    "df": 1767614152,
+    "checksum": 3878918713,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.09_other_win64.toml"
+  },
+  {
+    "df": 1150938098,
+    "checksum": 1676464914,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.09_steam_linux64.toml"
+  },
+  {
+    "df": 1767564047,
+    "checksum": 2218666050,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.09_steam_win64.toml"
+  },
+  {
+    "df": 1553832343,
+    "checksum": 1652565719,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.10_other_linux64.toml"
+  },
+  {
+    "df": 1768136971,
+    "checksum": 686079501,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.10_other_win64.toml"
+  },
+  {
+    "df": 2113527911,
+    "checksum": 1618347397,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.10_steam_linux64.toml"
+  },
+  {
+    "df": 1768126512,
+    "checksum": 3255841395,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.10_steam_win64.toml"
+  },
+  {
+    "df": 897226024,
+    "checksum": 3216295332,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.11_other_linux64.toml"
+  },
+  {
+    "df": 1772397629,
+    "checksum": 3306384544,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.11_other_win64.toml"
+  },
+  {
+    "df": 4197402194,
+    "checksum": 582455179,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.11_steam_linux64.toml"
+  },
+  {
+    "df": 1772395170,
+    "checksum": 3589404800,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.11_steam_win64.toml"
+  },
+  {
+    "df": 3948231871,
+    "checksum": 47268549,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.12_other_linux64.toml"
+  },
+  {
+    "df": 1776028185,
+    "checksum": 475247243,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.12_other_win64.toml"
+  },
+  {
+    "df": 1201854946,
+    "checksum": 1709416104,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.12_steam_linux64.toml"
+  },
+  {
+    "df": 1776024804,
+    "checksum": 488447062,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.12_steam_win64.toml"
+  },
+  {
+    "df": 1355609522,
+    "checksum": 751116740,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.13_other_linux64.toml"
+  },
+  {
+    "df": 1778584423,
+    "checksum": 1311802571,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.13_other_win64.toml"
+  },
+  {
+    "df": 2827844599,
+    "checksum": 4110946272,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.13_steam_linux64.toml"
+  },
+  {
+    "df": 1778581038,
+    "checksum": 1453084144,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.13_steam_win64.toml"
+  },
+  {
+    "df": 2851049841,
+    "checksum": 125607306,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.14_other_linux64.toml"
+  },
+  {
+    "df": 1779107282,
+    "checksum": 4100776696,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.14_other_win64.toml"
+  },
+  {
+    "df": 3824495851,
+    "checksum": 2708992220,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.14_steam_linux64.toml"
+  },
+  {
+    "df": 1779101691,
+    "checksum": 2986122196,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.14_steam_win64.toml"
+  },
+  {
+    "df": 527627461,
+    "checksum": 2683841731,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.15_other_linux64.toml"
+  },
+  {
+    "df": 1780916739,
+    "checksum": 1593112808,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.15_other_win64.toml"
+  },
+  {
+    "df": 3935968092,
+    "checksum": 927128994,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.15_steam_linux64.toml"
+  },
+  {
+    "df": 1780912077,
+    "checksum": 4254940303,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.15_steam_win64.toml"
+  },
+  {
+    "df": 2354341431,
+    "checksum": 1617357216,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.16_other_linux64.toml"
+  },
+  {
+    "df": 1785772316,
+    "checksum": 2666086292,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.16_other_win64.toml"
+  },
+  {
+    "df": 317591379,
+    "checksum": 3861316096,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.16_steam_linux64.toml"
+  },
+  {
+    "df": 1785767641,
+    "checksum": 1906109247,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.16_steam_win64.toml"
+  },
+  {
+    "df": 2673758196,
+    "checksum": 1970704029,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.17_other_linux64.toml"
+  },
+  {
+    "df": 1793724837,
+    "checksum": 1080591656,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.17_other_win64.toml"
+  },
+  {
+    "df": 3101101126,
+    "checksum": 1702660686,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.so",
+    "offsets": "/update-data/store/offsets/53.17_steam_linux64.toml"
+  },
+  {
+    "df": 1793721761,
+    "checksum": 1454499303,
+    "lib": "/update-data/store/libs/hook/0.4.1/hook_0.4.1.dll",
+    "offsets": "/update-data/store/offsets/53.17_steam_win64.toml"
+  },
+  {
+    "df": 2917877332,
+    "checksum": 2647029425,
+    "lib": "/update-data/store/libs/hook/0.5.0/hook_0.5.0.so",
+    "offsets": "/update-data/store/offsets/53.18_other_linux64.toml"
+  },
+  {
+    "df": 1797425550,
+    "checksum": 2874864788,
+    "lib": "/update-data/store/libs/hook/0.5.0/hook_0.5.0.dll",
+    "offsets": "/update-data/store/offsets/53.18_other_win64.toml"
+  },
+  {
+    "df": 3299875780,
+    "checksum": 1721244883,
+    "lib": "/update-data/store/libs/hook/0.5.0/hook_0.5.0.so",
+    "offsets": "/update-data/store/offsets/53.18_steam_linux64.toml"
+  },
+  {
+    "df": 1797423468,
+    "checksum": 3565743220,
+    "lib": "/update-data/store/libs/hook/0.5.0/hook_0.5.0.dll",
+    "offsets": "/update-data/store/offsets/53.18_steam_win64.toml"
+  }
+]
